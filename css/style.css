@@ -240,6 +240,7 @@ ul { list-style: none; }
   background: linear-gradient(135deg, #EEF4FF 0%, #F8FAFC 50%, #FFF3EC 100%);
   display: flex;
   align-items: center;
+  padding-top: 36px; /* navbar height */
   overflow: hidden;
   position: relative;
 }
@@ -897,7 +898,7 @@ ul { list-style: none; }
    RESPONSIVE
    ============================================================ */
 @media (max-width: 1024px) {
-  .hero-inner     { grid-template-columns: 1fr; gap: 48px; }
+  .hero-inner     { grid-template-columns: 1fr; gap: 48px; padding-block-start: 30px; }
   .hero-visual    { display: none; } /* Hide visual on tablet, show only on desktop */
   .about-inner    { grid-template-columns: 1fr; gap: 48px; }
   .about-visual   { order: -1; }
