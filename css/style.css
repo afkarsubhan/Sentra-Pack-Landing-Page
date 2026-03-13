@@ -240,7 +240,6 @@ ul { list-style: none; }
   background: linear-gradient(135deg, #EEF4FF 0%, #F8FAFC 50%, #FFF3EC 100%);
   display: flex;
   align-items: center;
-  padding-top: 72px; /* navbar height */
   overflow: hidden;
   position: relative;
 }
@@ -268,7 +267,7 @@ ul { list-style: none; }
   grid-template-columns: 1fr 1fr;
   gap: 60px;
   align-items: center;
-  padding-block: 60px;
+  padding-block-end: 60px;
   position: relative;
   z-index: 1;
 }
